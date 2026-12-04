@@ -3,6 +3,12 @@
   "title": "Strix Halo: Local AI on AMD Ryzen AI Max 395",
   "videos": [
     {
+      "id": "RUsjXfG4_O0",
+      "title": "Inkling 2 Mini on Strix Halo: Looped Transformers, Gufo, AMD Loom Serve",
+      "url": "https://www.youtube.com/watch?v=RUsjXfG4_O0",
+      "thumbnail": "https://i.ytimg.com/vi/RUsjXfG4_O0/hqdefault.jpg"
+    },
+    {
       "id": "A1vscZzkUg4",
       "title": "DeepSeek V4.1 Flash 1017 Update: 44% Fewer Tokens, Running on Strix / Gorgon Halo with DwarfStar",
       "url": "https://www.youtube.com/watch?v=A1vscZzkUg4",
@@ -85,12 +91,6 @@
       "title": "Low-Latency Strix Halo Cluster with RDMA (RoCE/Intel E810) and vLLM, Framework Desktop Boards",
       "url": "https://www.youtube.com/watch?v=nnB8a3OHS2E",
       "thumbnail": "https://i.ytimg.com/vi/nnB8a3OHS2E/hqdefault.jpg"
-    },
-    {
-      "id": "Q-Df49aVnMY",
-      "title": "Kimi-K2(1T)/GLM 4.7(355B) on a 4-Node Strix Halo Cluster - 512GB of Unified Memory",
-      "url": "https://www.youtube.com/watch?v=Q-Df49aVnMY",
-      "thumbnail": "https://i.ytimg.com/vi/Q-Df49aVnMY/hqdefault.jpg"
     }
   ]
 }
